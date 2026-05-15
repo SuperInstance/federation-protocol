@@ -21,3 +21,9 @@ Three signals are enough to make federation decisions: route work to the healthy
 ## The Falsifiation Test
 
 Launch two dummy PLATO instances. Feed the same coupling data to both. If the spectral gaps differ by > 0.1 under equivalent conditions, the protocol is invalid.
+
+## Related (May 2026)
+
+The event bus pattern from PLATO-NG (6 event types, pub/sub) applies here.
+Federated rooms communicate via the same tile protocol.
+See plato-ng services/pubsub.py for the reference implementation.
